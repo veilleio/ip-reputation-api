@@ -50,7 +50,7 @@ Assess the reputation of any IP address. Detects VPNs, proxies, Tor exit nodes, 
 
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
-| `query` | query | string | ✅ | The IP address to analyze (IPv4 or IPv6). |
+| `query` | query | string | ✅ | IPv4 or IPv6 address to score. |
 
 ### Python example
 
